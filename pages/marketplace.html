@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace - AzharCoin</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body class="marketplace-page">
+
+    <h1>University Marketplace</h1>
+
+    <p>Buy books and study materials using AzharCoin.</p>
+
+    <h2>Available Books</h2>
+
+    <div class="services">
+
+        <div class="wallet">
+            <img src="../images/Computer Science.jpg"
+                 alt="Computer Science Book"
+                 class="book-image">
+
+            <h3>Computer Science Book</h3>
+            <p>Price: 20 AZC</p>
+
+            <button class="buy-btn"
+                    data-book="Computer Science Book"
+                    data-price="20">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="wallet">
+            <img src="../images/Programming Notes.jpg"
+                 alt="Programming Notes"
+                 class="book-image">
+
+            <h3>Programming Notes</h3>
+            <p>Price: 15 AZC</p>
+
+            <button class="buy-btn"
+                    data-book="Programming Notes"
+                    data-price="15">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="wallet">
+            <img src="../images/Database Summary.jpg"
+                 alt="Database Summary"
+                 class="book-image">
+
+            <h3>Database Summary</h3>
+            <p>Price: 10 AZC</p>
+
+            <button class="buy-btn"
+                    data-book="Database Summary"
+                    data-price="10">
+                Buy Now
+            </button>
+        </div>
+
+    </div>
+
+    <p id="purchaseMessage"></p>
+
+    <p>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </p>
+
+    <script src="../js/marketplace.js"></script>
+
+</body>
+</html>
